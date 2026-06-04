@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# CDK
+cdk.out/
+cdk.context.json
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
